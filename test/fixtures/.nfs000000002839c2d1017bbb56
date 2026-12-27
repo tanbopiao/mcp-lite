@@ -1,5 +1,0 @@
-{
-  "mcpServers": {
-    "up": { "command": "node", "args": ["--import", "tsx", "scripts/smoke-upstream.ts"] }
-  }
-}
