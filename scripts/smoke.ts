@@ -22,7 +22,8 @@ const deadline = Date.now() + 15000;
 while (Date.now() < deadline) {
   const okList = out.includes('"name":"up__hello"');
   const okCall = out.includes("hi from upstream");
-  const okStatus = out.includes('"state"');
+  // hub__status returns pretty JSON embedded (and escaped) inside the JSON-RPC response
+  const okStatus = out.includes('\\"state\\"');
   if (okList && okCall && okStatus) {
     console.log("SMOKE OK: tools/list, proxied call and hub__status all verified");
     hub.kill();
