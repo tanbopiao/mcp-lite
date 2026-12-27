@@ -1,0 +1,28 @@
+{
+  "name": "mcp-lite",
+  "version": "0.1.0",
+  "description": "A lightweight MCP hub: aggregate multiple MCP servers behind a single endpoint",
+  "type": "module",
+  "bin": {
+    "mcp-lite": "dist/index.js"
+  },
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "tsx --test test/*.test.ts",
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.29.0",
+    "zod": "^3.25.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
